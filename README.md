@@ -1,6 +1,6 @@
 # Suhas Gaikwad | Data Analyst & Business Analyst Portfolio
 
-**Live site:** https://gsuhas2005-hub.github.io
+**Live site:** https://github.com/gsuhas2005-hub/My_Portfolio
 
 I'm a Data Analyst from Pune. I use SQL, Python, Excel and Power BI to turn raw data into clear business insights.
 
